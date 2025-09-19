@@ -23,8 +23,7 @@ The goal is to help HR teams understand **why employees leave**, identify high-r
 - Are employees with **low job satisfaction** or **no promotions** more likely to leave?
 - How does **tenure (YearsAtCompany)** affect attrition?
 
-## SQL Queries
-All queries are available in [`analysis_queries.sql`](./analysis_queries.sql).  
+## SQL Queries  
 Example query for attrition by department:
 
 ```sql
